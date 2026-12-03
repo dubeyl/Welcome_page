@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Léandre Dubey. I am working as a Risk Manager at the FOT Switzerland. I studied Digital Neuroscience at the University of Fribourg with a 1 year Master Thesis in EPFL.
-- 📄 My github page is a small portfolio where you will find the projects on which I collaborated during my studies. If you want to know more about me, see my CV.
+- 📄 My github page is a small portfolio where you will find the projects on which I collaborated during my studies. If you want to know more about me, go to my LinkedIn (probably the most uptodate).
 - 👀 I love talking about AI, data, neuroscience and any other science topics.
 - 🌱 I’m currently learning data analysis with machine learning algorithms. I am trying my own projects of automation with LLMs.
 - 💞️ Reach out if you want to talk about a project in the above topics.
